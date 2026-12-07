@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>קטלוג המצגות – כל המצגות באתר לפי נושאים | הקול החמישי</title>
+<meta name="description" content="5,025 מצגות לימוד לפי נושאים – חומש, נביאים, משנה, הלכה, חגים, תפילה, גדולי ישראל וארץ ישראל. מחפשים ופותחים בלחיצה · בחינם">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5fb;--card:#fff;--ink:#1f2340;--mute:#666a86;--line:#e4e2f0;--acc:#4f46e5}
+@media (prefers-color-scheme:dark){:root{--bg:#141729;--card:#1e2238;--ink:#eef0f8;--mute:#a7abc6;--line:#2e3352;--acc:#a5b4fc}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Heebo,Arial,sans-serif;line-height:1.55}
+main{max-width:1100px;margin:auto;padding:16px}
+.hero{display:grid;grid-template-columns:1fr 260px;gap:18px;align-items:center;margin:6px 0 14px}
+.hero img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:18px}
+.hero h1{margin:0 0 6px;font-size:clamp(1.6rem,4vw,2.3rem)}
+.hero p{margin:0;color:var(--mute)}
+.home{font-size:.9em;color:var(--acc);text-decoration:none}
+@media (max-width:640px){.hero{grid-template-columns:1fr}.hero img{order:-1;aspect-ratio:2/1}}
+#q{width:100%;font:inherit;font-size:1.05em;padding:12px 16px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);margin:6px 0 14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;gap:2px;padding:16px;border-radius:16px;color:#fff;text-decoration:none;
+  background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 62%,#000));box-shadow:0 6px 18px rgba(0,0,0,.12);transition:transform .15s}
+.tile:hover{transform:translateY(-3px)}
+.tile b{font-size:1.15em}.tile span{font-size:1.8em}.tile small{opacity:.9}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}
+.bar h2{margin:0 0 0 8px;font-size:1.5em}
+.back{font:inherit;border:0;background:var(--card);color:var(--acc);border-radius:10px;padding:6px 12px;cursor:pointer;border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.chips a{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:3px 11px;text-decoration:none;font-size:.88em}
+.chips a:hover{border-color:var(--c)}
+h3{margin:22px 0 8px;padding-bottom:4px;border-bottom:3px solid var(--c);font-size:1.15em}
+h3 small{color:var(--mute);font-weight:400}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.it{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;text-decoration:none;color:var(--ink)}
+.it:hover{border-color:var(--c,var(--acc))}
+.it img{width:64px;height:48px;object-fit:cover;border-radius:8px;flex:none;background:var(--line)}
+.ic{width:64px;height:48px;border-radius:8px;flex:none;display:grid;place-items:center;font-size:1.5em;background:color-mix(in srgb,var(--c,var(--acc)) 15%,var(--card))}
+.it b{display:block;font-weight:600;font-size:.97em}
+.meta{font-size:.8em;color:var(--mute)}
+.f{display:inline-block;font-size:.74em;font-weight:700;border-radius:6px;padding:0 6px;margin-left:4px;color:#fff;background:#64748b}
+.f.gamma{background:#7c3aed}.f.ppt{background:#ea580c}.f.html{background:#0891b2}
+.mine{color:var(--c,var(--acc));font-weight:600}
+.alt{font-size:.8em}
+.more{display:block;margin:10px auto;font:inherit;padding:8px 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--acc);cursor:pointer}
+.sig{margin:34px 0 10px;padding:16px;border-radius:14px;background:var(--card);border:2px solid #d97706}
+.sig a{color:var(--acc)}
+.empty{color:var(--mute);padding:20px 0}
+</style>
+<meta property="og:title" content="קטלוג המצגות – כל המצגות באתר לפי נושאים | הקול החמישי">
+<meta property="og:description" content="5,025 מצגות לימוד לפי נושאים – חומש, נביאים, משנה, הלכה, חגים, תפילה, גדולי ישראל וארץ ישראל. מחפשים ופותחים בלחיצה · בחינם">
+<meta property="og:image" content="https://www.kol-toda.co.il/presentations/og/sr-presentations-index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kol-toda.co.il/presentations/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.kol-toda.co.il/presentations/">
+<script async src="https://www.kol-toda.co.il/a.js"></script>
+</head>
+<body>
+<main>
+<a class="home" href="https://www.kol-toda.co.il/">← הקול החמישי – דף הבית</a>
+<div class="hero">
+  <div>
+    <h1>קטלוג המצגות</h1>
+    <p>כל המצגות שבאתר במקום אחד, לפי נושאים: 5,025 מצגות (1,893 מהן של הרב יהודה טאוב). כל מצגת היא קישור למקום שלה באתר, ושם נפתחת – גאמה, PowerPoint או מצגת לצפייה ישירה בדפדפן.</p>
+  </div>
+  <img src="img/hero.webp" alt="">
+</div>
+<input id="q" type="search" placeholder="חיפוש מצגת – למשל: חנוכה לגן, ברוך שאמר, רבי עקיבא" autocomplete="off" aria-label="חיפוש מצגת">
+<div id="view"></div>
+<div class="sig">📚 עוד חומרי לימוד – חינם, במאגר הקול החמישי: <a href="https://www.kol-toda.co.il/search/">https://www.kol-toda.co.il/search/</a><br>
+המאגר המלא: <a href="https://www.kol-toda.co.il/">https://www.kol-toda.co.il/</a></div>
+</main>
+<script src="data.js"></script>
+<script>
+const $ = id => document.getElementById(id), V = $("view");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const norm = s => String(s || "").replace(/[֑-ׇ]/g, "").replace(/[״"׳'`]/g, "").replace(/[ךםןףץ]/g, c => "כמנפצ"["ךםןףץ".indexOf(c)]).toLowerCase();
+const FN = {gamma: "גאמה", ppt: "PowerPoint", html: "מצגת באתר"}, FI = {gamma: "✨", ppt: "📊", html: "🖥️"};
+function item(x, c) {
+  const [t, u, u2, f, src, mine, th, cat, also] = x;
+  const im = th ? `<img src="https://drive.google.com/thumbnail?id=${esc(th)}&sz=w160" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=ic>${FI[f] || "📊"}</div>'">` : `<div class="ic">${FI[f] || "📊"}</div>`;
+  const al = also && also.length ? ` · מופיעה גם ב${esc(also.join(", "))}` : "";
+  const g2 = u2 ? ` · <a class="alt" href="${esc(u2)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">בגאמה</a>` : "";
+  return `<div class="it" style="--c:${c}">${im}<div><a href="${esc(u)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><b>${esc(t)}</b></a>`
+    + `<div class="meta"><span class="f ${f}">${FN[f] || f}</span>${mine ? `<span class="mine">של הרב · </span>` : ""}${esc(cat)}${al}${g2}</div></div></div>`;
+}
+function home() {
+  V.innerHTML = `<div class="tiles">${DATA.map(t => `<a class="tile" style="--c:${t.c}" href="#${t.k}"><span>${t.e}</span><b>${esc(t.n)}</b><small>${t.N.toLocaleString("he")} מצגות · ${t.s.length} חלקים</small></a>`).join("")}</div>`;
+}
+function topic(k) {
+  const t = DATA.find(t => t.k === k); if (!t) return home();
+  const LIM = 60;
+  V.innerHTML = `<div class="bar"><h2>${t.e} ${esc(t.n)}</h2><button class="back" onclick="location.hash=''">← כל הנושאים</button></div>`
+    + `<div class="chips">${t.s.map(([s, r], i) => `<a href="#${k}/${i}" style="--c:${t.c}">${esc(s)} (${r.length})</a>`).join("")}</div>`
+    + t.s.map(([s, r], i) => `<h3 id="s${i}" style="--c:${t.c}">${esc(s)} <small>(${r.length})</small></h3><div class="list" data-i="${i}">${r.slice(0, LIM).map(x => item(x, t.c)).join("")}</div>`
+      + (r.length > LIM ? `<button class="more" data-i="${i}">עוד ${r.length - LIM} מצגות ←</button>` : "")).join("");
+  V.querySelectorAll(".more").forEach(b => b.onclick = () => {
+    const i = +b.dataset.i; V.querySelector(`.list[data-i="${i}"]`).innerHTML = t.s[i][1].map(x => item(x, t.c)).join(""); b.remove();
+  });
+}
+let ALL = null;
+function search(q) {
+  if (!ALL) { ALL = []; for (const t of DATA) for (const [s, r] of t.s) for (const x of r) ALL.push([norm(x[0] + " " + s + " " + t.n + " " + x[7]), x, t, s]); }
+  const w = norm(q).split(/\s+/).filter(Boolean);
+  const hit = ALL.filter(([n]) => w.every(x => n.includes(x)));
+  hit.sort((a, b) => b[1][5] - a[1][5]);
+  V.innerHTML = `<div class="bar"><h2>🔍 ${hit.length.toLocaleString("he")} מצגות</h2><button class="back" onclick="$('q').value='';route()">← כל הנושאים</button></div>`
+    + (hit.length ? `<div class="list">${hit.slice(0, 300).map(([, x, t, s]) => item(x, t.c)).join("")}</div>` + (hit.length > 300 ? `<p class="empty">מוצגות 300 הראשונות – אפשר לדייק את החיפוש.</p>` : "")
+      : `<p class="empty">לא נמצאה מצגת. נסו מילה אחרת, או <a href="https://www.kol-toda.co.il/search/">את החיפוש של כל האתר</a>.</p>`);
+}
+function route() {
+  const q = $("q").value.trim(); if (q.length > 1) return search(q);
+  const [k, i] = decodeURIComponent(location.hash.slice(1)).split("/");
+  if (!k) return home();
+  topic(k);
+  if (i) document.getElementById("s" + i)?.scrollIntoView(); else scrollTo(0, $("q").offsetTop);
+}
+let tm; $("q").oninput = () => { clearTimeout(tm); tm = setTimeout(route, 200); };
+addEventListener("hashchange", route); route();
+</script>
+</body>
+</html>

@@ -88,6 +88,7 @@ h3 small{color:var(--mute);font-weight:400}
 <form class="botbox" id="botbox"><b>🤖 הבוט של המצגות</b><span>הבוט מכיר כל מצגת בקטלוג, ואת מצגות הגאמה קרא שקף אחרי שקף – שאלו בשפה חופשית ותקבלו קישורים, גם לשקף מסוים</span><div><input id="botq" placeholder="למשל: מצגת על רבי חנינא בן דוסא לכיתה ד, או: כמה מצגות יש על פסח?" autocomplete="off" aria-label="שאלה לבוט"><button>שאלו</button></div><a href="../bot-presentations/" target="_blank" rel="noopener">פתיחת הבוט במסך מלא ←</a></form>
 <script>document.getElementById("botbox").onsubmit=function(e){e.preventDefault();var q=document.getElementById("botq").value.trim();if(!q)return;
 e.target.innerHTML='<b>🤖 הבוט של המצגות</b><iframe src="../bot-presentations/?embed=1&q='+encodeURIComponent(q)+'" title="הבוט של המצגות"></iframe><a href="../bot-presentations/" target="_blank" rel="noopener">פתיחת הבוט במסך מלא ←</a>';};</script>
+<p class="lockedlink" style="margin:0 0 10px"><a href="locked.html" style="color:#6d28d9;font-weight:700">🔒 מצגות באתר בקוד</a> <span style="color:var(--mute);font-size:.9em">– מצגות שיש בהן תמונות נשים נפתחות כאן בגאמה; עותק באתר בקוד</span></p>
 <input id="q" type="search" placeholder="חיפוש מצגת – למשל: חנוכה לגן, ברוך שאמר, רבי עקיבא" autocomplete="off" aria-label="חיפוש מצגת">
 <div id="view"></div>
 <div class="sig">📚 עוד חומרי לימוד – חינם, במאגר הקול החמישי: <a href="https://www.kol-toda.co.il/search/">https://www.kol-toda.co.il/search/</a><br>

@@ -9,10 +9,16 @@
    "path": "index.html",
    "title": "קטלוג המצגות – כל המצגות באתר לפי נושאים | הקול החמישי",
    "description": "5,098 מצגות לימוד לפי נושאים – חומש, נביאים, משנה, הלכה, חגים, תפילה, גדולי ישראל וארץ ישראל. מחפשים ופותחים בלחיצה · בחינם"
+  },
+  {
+   "path": "locked.html",
+   "title": "מצגות באתר – בקוד",
+   "description": "",
+   "noindex": true
   }
  ],
- "n_pages": 1,
- "lastmod": "2026-12-07",
- "source": "b19e70e6aeb646aa2d912a768f8d70ba3f11fd99",
+ "n_pages": 2,
+ "lastmod": "2026-12-08",
+ "source": "bd7e3a6b35808df2d93b68e2e56763377a6eb660",
  "context": "d0bef0a52d321fb8"
 }
